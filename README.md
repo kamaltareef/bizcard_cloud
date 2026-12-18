@@ -52,10 +52,21 @@ otherwise requests fail with `permission-denied`.
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![List](screenshots/1_cards_list.png) | ![Firebase](screenshots/2_firebase_cards.png) |
-| ![Edit](screenshots/3_edit_form.png) | ![Delete](screenshots/4_delete_dialog.png) |
+### 1. Cards list (live from Firestore, with counter)
+
+<img src="screenshots/1_cards_list.png" alt="Cards list" width="360">
+
+### 2. The `cards` collection in Firebase Console
+
+<img src="screenshots/2_firebase_cards.png" alt="Firebase Console – cards collection" width="800">
+
+### 3. Edit form (pre-filled)
+
+<img src="screenshots/3_edit_form.png" alt="Edit form" width="360">
+
+### 4. Delete confirmation dialog
+
+<img src="screenshots/4_delete_dialog.png" alt="Delete dialog" width="360">
 
 ## Requirements
 
