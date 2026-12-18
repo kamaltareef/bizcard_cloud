@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Tutorial 8: the notes (as in station 4, with delete from M1)
+    match /notes/{noteId} {
+      allow read: if true;
+      allow create: if request.resource.data.text is string
+                    && request.resource.data.text.size() > 0
+                    && request.resource.data.text.size() <= 40;
+      allow delete: if true;
+      allow update: if false;
+    }
+    // The task: business cards
+    match /cards/{cardId} {
+      // Everyone may read the cards
+      allow read: if true;
+      // A new card or a changed card must have a name of 1 to 40 characters
+      allow create, update: if request.resource.data.name is string
+                            && request.resource.data.name.size() > 0
+                            && request.resource.data.name.size() <= 40;
+      // Everyone may delete a card
+      allow delete: if true;
+    }
+  }
+}
