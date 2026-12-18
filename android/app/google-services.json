@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "94930335953",
+    "project_id": "notes-cloud-9beef",
+    "storage_bucket": "notes-cloud-9beef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94930335953:android:d3acc2b9b4c0ac0edcedf0",
+        "android_client_info": {
+          "package_name": "com.example.notes_cloud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9nrRZ39w60l_ZQsRrsq5zmsfmuYhYFH0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
